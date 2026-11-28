@@ -1,7 +1,7 @@
 // ====== EDIT THESE DETAILS ======
 const SHOP = {
   name: "Vaibhav Uniform & Hosiery Centre",
-  phone: "91937110104", "+91 9637051540"          // WhatsApp number with country code, no + or spaces
+  phone: "91937110104", "+91 9637051540",          // WhatsApp number with country code, no + or spaces
   phoneShow: "+91 9371108104", and "+91 9637051540",
   address: " Patel Chowk,Barshi-413401",
   hours: "Mon–Sun: 10 am – 10 pm",
