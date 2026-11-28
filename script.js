@@ -1,10 +1,11 @@
 // ====== EDIT THESE DETAILS ======
 const SHOP = {
   name: "Vaibhav Uniform & Hosiery Centre",
-  phone: "919999999999",          // WhatsApp number with country code, no + or spaces
-  phoneShow: "+91 99999 99999",
-  address: "Add your shop address here",
-  hours: "Mon–Sat: 10 am – 8 pm"
+  phone: "91937110104", "+91 9637051540"          // WhatsApp number with country code, no + or spaces
+  phoneShow: "+91 9371108104", and "+91 9637051540",
+  address: " Patel Chowk,Barshi-413401",
+  hours: "Mon–Sun: 10 am – 10 pm",
+  location: "https://maps.app.goo.gl/mLfc8J1PJyVzSrFq6"
 };
 // ====== PRODUCTS (change names, sizes, colours freely) ======
 const P = {
